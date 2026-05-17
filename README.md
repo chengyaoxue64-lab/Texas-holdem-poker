@@ -42,6 +42,21 @@ tests/
 
 ## Install
 
+Install Node.js first if your terminal does not recognize `npm`:
+
+```bash
+node --version
+npm --version
+```
+
+If either command fails, install Node.js LTS from <https://nodejs.org/> and reopen your terminal. On Windows PowerShell, if `npm` is found but blocked by script policy, run:
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+```
+
+Then install the project:
+
 ```bash
 npm install
 ```
